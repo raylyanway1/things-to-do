@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Adventures in Los Angeles</title>
+
+<style>
+:root{
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --primary:#2563eb;
+    --secondary:#64748b;
+    --text:#0f172a;
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --radius:20px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:clamp(2rem,5vw,4rem);
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    opacity:.95;
+    font-size:1.1rem;
+}
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin:60px 0 30px;
+    font-size:2rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:24px;
+    margin-bottom:70px;
+}
+
+.card{
+    background:var(--card);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card-image{
+    height:180px;
+    background-size:cover;
+    background-position:center;
+}
+
+.card-content{
+    padding:22px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:1.3rem;
+}
+
+.location{
+    color:var(--primary);
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.description{
+    color:var(--secondary);
+    margin-bottom:15px;
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.tag{
+    background:#eef2ff;
+    color:#4338ca;
+    padding:6px 10px;
+    border-radius:999px;
+    font-size:.85rem;
+}
+
+.footer{
+    text-align:center;
+    padding:40px 20px;
+    color:var(--secondary);
+}
+
+@media (max-width:600px){
+    .hero{
+        padding:60px 20px;
+    }
+
+    .card-image{
+        height:160px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <h1>🌟 Family Adventures in Los Angeles</h1>
+    <p>
+        Unique experiences for families with kids ages 10–13.
+        Explore space, ships, science, mysteries, knights, and more.
+    </p>
+</header>
+
+<main class="container">
+
+    <h2 class="section-title">Top Activities</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🔭 Griffith Observatory</h3>
+                <div class="location">Los Angeles</div>
+                <p class="description">
+                    Planetarium shows, telescopes, and spectacular city views.
+                </p>
+                <div class="tags">
+                    <span class="tag">Space</span>
+                    <span class="tag">Science</span>
+                    <span class="tag">Night Adventure</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🚀 NASA JPL</h3>
+                <div class="location">Pasadena</div>
+                <p class="description">
+                    Learn about Mars rovers and real space exploration missions.
+                </p>
+                <div class="tags">
+                    <span class="tag">NASA</span>
+                    <span class="tag">Engineering</span>
+                    <span class="tag">STEM</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>⚓ USS Iowa</h3>
+                <div class="location">San Pedro</div>
+                <p class="description">
+                    Explore a real battleship, command rooms, and giant naval guns.
+                </p>
+                <div class="tags">
+                    <span class="tag">History</span>
+                    <span class="tag">Exploration</span>
+                    <span class="tag">Ships</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🔭 Mount Wilson Observatory</h3>
+                <div class="location">Mount Wilson</div>
+                <p class="description">
+                    Giant telescopes and mountain-top views above Los Angeles.
+                </p>
+                <div class="tags">
+                    <span class="tag">Astronomy</span>
+                    <span class="tag">Mountains</span>
+                    <span class="tag">Unique</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1521295121783-8a321d551ad2?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🦖 La Brea Tar Pits</h3>
+                <div class="location">Los Angeles</div>
+                <p class="description">
+                    Mammoths, fossils, and active excavation sites.
+                </p>
+                <div class="tags">
+                    <span class="tag">Dinosaurs</span>
+                    <span class="tag">Science</span>
+                    <span class="tag">Fossils</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1544717305-2782549b5136?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🏰 Medieval Times</h3>
+                <div class="location">Buena Park</div>
+                <p class="description">
+                    Knights, jousting, horses, and dinner all in one show.
+                </p>
+                <div class="tags">
+                    <span class="tag">Live Show</span>
+                    <span class="tag">Knights</span>
+                    <span class="tag">Family Fun</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🧩 Escape Room Adventure</h3>
+                <div class="location">Los Angeles</div>
+                <p class="description">
+                    Solve puzzles and work together to escape before time runs out.
+                </p>
+                <div class="tags">
+                    <span class="tag">Teamwork</span>
+                    <span class="tag">Puzzles</span>
+                    <span class="tag">Adventure</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image"
+                style="background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1200');">
+            </div>
+            <div class="card-content">
+                <h3>🚢 Queen Mary</h3>
+                <div class="location">Long Beach</div>
+                <p class="description">
+                    Explore a legendary ocean liner filled with history and secrets.
+                </p>
+                <div class="tags">
+                    <span class="tag">Ship</span>
+                    <span class="tag">History</span>
+                    <span class="tag">Exploration</span>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    Family Adventure Planner • Los Angeles Area • Perfect for ages 10–13
+</footer>
+
+</body>
+</html>
